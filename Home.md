@@ -1,3 +1,3 @@
-[](http://imgur.com/Db7qxXp)
+![](http://imgur.com/Db7qxXp)
 
 [Project Management Documentation](https://drive.google.com/folderview?id=0B5KiWm2ySCwMUTBOWDVib1NEMHc&usp=sharing) 
