@@ -6,6 +6,8 @@
 
 ### Testing Strategy 
 
+[Testing Strategy](https://github.com/jlashomb9/SeniorProject201516/wiki/Testing)
+
 ### Trouble Shooting
 
 
