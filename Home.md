@@ -14,6 +14,10 @@
 
 [Trouble Shooting](https://github.com/jlashomb9/SeniorProject201516/wiki/Trouble-Shooting)
 
+### Web Application
+
+[Client Application Screens](https://github.com/jlashomb9/SeniorProject201516/wiki/Web-Application)
+
 ## Architecture Diagram
 
 ![](http://i.imgur.com/Db7qxXp.png)
