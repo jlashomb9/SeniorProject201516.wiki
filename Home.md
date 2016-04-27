@@ -25,3 +25,7 @@
 ## Video Player
 
 ![](http://imgur.com/sNsYwEa.png)
+
+## Launch Videos
+
+![](http://imgur.com/jDhBjvN.png)
