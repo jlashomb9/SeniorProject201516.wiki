@@ -164,8 +164,6 @@ video_encoder.c:89:42: error: 'PIX_FMT_YUV420P' undeclared (first use in this fu
 
   video_output_file­>codec_ctx­>pix_fmt = PIX_FMT_YUV420P;
 
-                                          ^
-
 video_encoder.c:89:42: note: each undeclared identifier is reported only once for each 
 
 function it appears in
@@ -180,8 +178,6 @@ video_encoder.c:208:5: warning: 'coded_frame' is deprecated (declared at
 
 pkt.pts;
 
-     ^
-
 video_encoder.c:208:5: warning: 'coded_frame' is deprecated (declared at 
 
 /usr/local/include/libavcodec/avcodec.h:2878) [­Wdeprecated­declarations]
@@ -192,17 +188,11 @@ video_encoder.c:209:5: warning: 'coded_frame' is deprecated (declared at
 
      video_codec_ctx­>coded_frame­>pkt_dts = pkt.dts;
 
-     ^
-
 video_encoder.c:210:5: warning: 'coded_frame' is deprecated (declared at 
 
 /usr/local/include/libavcodec/avcodec.h:2878) [­Wdeprecated­declarations]
 
-     video_codec_ctx­>coded_frame­>key_frame = (pkt.flags & AV_PKT_FLAG_KEY) ? 1 : 
-
-0;
-
-     ^
+     video_codec_ctx­>coded_frame­>key_frame = (pkt.flags & AV_PKT_FLAG_KEY) ? 1 : 0;
 
 make[2]: *** [video_encoder.o] Error 1
 
