@@ -9,3 +9,7 @@
 ## Launch Videos
 
 ![](http://imgur.com/jDhBjvN.png)
+
+## Adding/Shutting Down Hosted Video Feeds
+
+![](http://imgur.com/euxL6gP.png)
