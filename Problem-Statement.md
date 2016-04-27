@@ -1,6 +1,6 @@
-Problem Statement for MPEG DASH Video Streaming
+# Problem Statement for MPEG DASH Video Streaming
 
-High Level Problem Summary
+## High Level Problem Summary
 
 Bandwidth can be a problem when streaming a live feed of video,  by using MPEG DASH we 
 
@@ -8,7 +8,7 @@ will be able to throttle the bandwidth to the needs of the user without losing a
 
 the stream.  
 
-Summary Of the Primary Success Criteria
+## Summary Of the Primary Success Criteria
 
 ● User stories will be planned and approved by the client.
 
@@ -16,7 +16,7 @@ Summary Of the Primary Success Criteria
 
 ● Use cases will be based off the requirements.
 
-Scope
+## Scope
 
 The MPEG DASH Video Streaming application will be used by Scientia LLC taking in a live 
 
@@ -30,7 +30,7 @@ this will be a standalone application, and will not be put integrated into the S
 
 system.
 
-Features that are not in the scope of the project
+## Features that are not in the scope of the project
 
 ● Transcribing metadata
 
@@ -56,8 +56,6 @@ Feature No. Feature Name
 
 5 Ability to skip to the beginning of the video feed.
 
-stream.
-
 6 Ability to fast forward the video while keeping a live feed coming in.
 
 7 Ability to rewind the video while keeping a live feed coming in.
@@ -80,27 +78,19 @@ stream.
 
 21 System should start recording video when connected to hardware
 
-23 The system shall provide management and configuration functions
+23 ­ The system shall provide management and configuration functions
 
-of the user.
+* Management capabilities shall include:
 
-software like VLC to our web page.
+­ * * Addition and removal of recorded video feeds
 
-still and color it green.
+­ * * Configuration of output data feeds such as Cursor on Target (CoT)
+
+­ * * Management of video archives: import of videos from local drive or removable media and deletion of existing video.
+
+ * * Any settings shall persist through power cycling.
 
 24 System should be able to know these features of the video:
-
-  ­ Management capabilities shall include:
-
-­ Addition and removal of recorded video feeds
-
-­ Configuration of output data feeds such as Cursor on Target (CoT)
-
-­ Management of video archives: import of videos from local drive or 
-
-removable media and deletion of existing video.
-
-  ­ Any settings shall persist through power cycling.
 
 1. Timestamp
 
@@ -118,27 +108,27 @@ removable media and deletion of existing video.
 
 22 Ability to export video data to an external device.
 
-Key enabling features
+## Key enabling features
 
-Feature No. Feature Name
+### Feature No.       ### Feature Name
 
-15 Compatible with a Red Hat
+15            Compatible with a Red Hat
 
-16 Web browser with HTML5
+16             Web browser with HTML5
 
-Key interfaces
+## Key interfaces
 
-Feature No. Feature Name
+### Feature No.    ### Feature Name
 
-17 Use the MPEG DASH library
+17                 Use the MPEG DASH library
 
-18 Use multicast and gpac libraries to stream videos.
+18                Use multicast and gpac libraries to stream videos.
 
-2.0 Form
+# 2.0 Form
 
-Key Attributes
+## Key Attributes
 
-Performance and Capacity
+### Performance and Capacity
 
 ● The application should adjust the video quality based on the bandwidth of 
 
@@ -148,7 +138,7 @@ the client.
 
 (Constraint imposed by the client).
 
-Reliability and Availability 
+### Reliability and Availability 
 
 ● The application should not lag. Even when bandwidth is low, it should still 
 
@@ -168,7 +158,7 @@ rewind, fast forward, skip to the end, skip to the beginning (Constraint
 
 imposed by the client).
 
-Modifiability, maintainability and customizability
+### Modifiability, maintainability and customizability
 
 ● The system should be able to adapt to new feature that the client decides 
 
@@ -178,13 +168,13 @@ he wishes to have in the application.
 
 customization and modification.
 
-Security
+### Security
 
 ● Since our application will be standalone from the current system at 
 
 Scientia LLC we will not need to worry about security.
 
-Testability
+### Testability
 
 ● Development will be separate from the testing and deployment. This will 
 
@@ -194,7 +184,7 @@ allow for regression of the application.
 
 sprint task details.  
 
-Hardware and Software Constraints
+### Hardware and Software Constraints
 
 ● The client side must be a web based application that will use the 
 
@@ -202,21 +192,21 @@ Meteor.js framework and using a relational database like MongoDB.
 
 ● The server side of the system is required to be a red hat linux server.
 
-Key Interfaces
+### Key Interfaces
 
 ● Integration with MPEG DASH is required.
 
 ● Integration with multicast and gpac will be required.
 
-Required Standards
+### Required Standards
 
 ● Will support object­oriented coding style, regression testing, verification, 
 
 and validation.
 
-3.0 Economy
+# 3.0 Economy
 
-Business Context
+## Business Context
 
 The client wants to know if it is even possible for a web application with MPEG DASH to 
 
@@ -226,13 +216,13 @@ application but they would like web based application.   Since the technology is
 
 is possible that the application before they decide to replace their current system.  
 
-Customer Organization Constraints
+## Customer Organization Constraints
 
 The military either the military will be the end user of the this product.  The developers at 
 
 Scientia will have need to used the software for maintenance and adding features to the system. 
 
-Development Organization Constraints
+## Development Organization Constraints
 
 Since the application will be a standalone from the currently implemented system we will 
 
@@ -240,7 +230,7 @@ not have any constraint on what we can and cannot access.  We will be regression
 
 testing with our own videos putting no constraints on our video stream.
 
-Key Risks and Uncertainty
+## Key Risks and Uncertainty
 
 ● Components do not work together, such as DASH not working with a meteor.js webapp 
 
@@ -268,7 +258,9 @@ when/if the quality ever dropped below par and be able to quickly identify the p
 
 area.
 
-● Scalability. This is a low risk as the initial design will only encompass one server and 
+## Scalability
+
+● This is a low risk as the initial design will only encompass one server and 
 
 many clients. However the system will be designed in a scalable way such that if the 
 
@@ -284,15 +276,15 @@ project does change and the project is not scalable in its current design, we wi
 
 spend a sprint refactoring the code in a more manageable way.
 
-4.0 Time
+# 4.0 Time
 
-Historical Context
+## Historical Context
 
 The system is a replacement for the current system they have implemented for 
 
 streaming videos.
 
-Current Context
+## Current Context
 
 The market window will be quite long since it will be implemented into a military 
 
@@ -300,7 +292,7 @@ surveillance system.  The only competitive software is the current system that a
 
 implemented.
 
-Future Context
+## Future Context
 
 The application will possibly be one part of the military surveillance system that is used 
 
@@ -308,7 +300,7 @@ in the field. Once the application is finished Scientia will need to integrate i
 
 system.
 
-Development Time
+## Development Time
 
 The time taken to develop the product will depend on the following:
 
@@ -316,18 +308,20 @@ The time taken to develop the product will depend on the following:
 
 ● Number of man hours required
 
-5.0 Key Stakeholders
+# 5.0 Key Stakeholders
 
-Name Project Relationship Signature
+### Name                        ### Project Relationship 
 
-Lucas Johnson Client
+Lucas Johnson                      Client
 
-Michael Hewner Project Advisor
+Michael Hewner                  Project Advisor
 
-Jordan LaShomb Project Team
+Sid Stamm                       Project Advisor
 
-Andrew Yuk Project Team
+Jordan LaShomb                  Project Team
 
-Brandon Tom Project Team
+Andrew Yuk                      Project Team
 
-Orry Jarvis Project Team
+Brandon Tom                     Project Team
+
+Orry Jarvis                     Project Team
