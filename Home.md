@@ -6,6 +6,8 @@
 
 ### Testing Strategy 
 
+### Trouble Shooting
+
 
 ## Architecture Diagram
 
