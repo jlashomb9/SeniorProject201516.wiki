@@ -1,5 +1,3 @@
-# Project Plan
-
 ## Sprint
 
 ● Sprints are paced at one­week intervals, starting and ending on Wednesday.
