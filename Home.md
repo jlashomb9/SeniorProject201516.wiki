@@ -20,4 +20,4 @@
 
 ## Client UI
 
-![](http://imgur.com/Bid1g0m)
+![](http://imgur.com/Bid1g0m.png)
