@@ -10,7 +10,7 @@
 
 ### Trouble Shooting
 
-[Trouble Shooting](https://github.com/jlashomb9/SeniorProject201516/wiki/Troubleshooting)
+[Trouble Shooting](https://github.com/jlashomb9/SeniorProject201516/wiki/Trouble-Shooting)
 
 ## Architecture Diagram
 
