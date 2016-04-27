@@ -1,5 +1,3 @@
-[Project Management Documentation](https://drive.google.com/folderview?id=0B5KiWm2ySCwMUTBOWDVib1NEMHc&usp=sharing) 
-
 ### List of Design Documents 
 
 [Design Process](https://github.com/jlashomb9/SeniorProject201516/wiki/Design-Documents)
