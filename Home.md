@@ -2,6 +2,10 @@
 
 [Design Process](https://github.com/jlashomb9/SeniorProject201516/wiki/Design-Documents)
 
+### Video Encoder Guides
+
+[Encoder Guides](https://github.com/jlashomb9/SeniorProject201516/wiki/Video-Encoder-Guides)
+
 ### Testing Strategy 
 
 [Testing Strategy](https://github.com/jlashomb9/SeniorProject201516/wiki/Testing)
