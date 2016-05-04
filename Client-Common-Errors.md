@@ -8,4 +8,8 @@ Q: What do I do I am editing the CSS and the launch video modal or add video mod
 
 A: There is an error with the z-index of the page.  The grayed out part of the modal is actually put on top of the rest of the page making is so you are unable to interact with the rest of the page.  
 
+Q: When trying to add a local video to the Add Video Modal why does it seem like nothing is happening.
+
+A: It may appear to be hanging but the video is being uploaded, there just isn't a progress bar to show the current amount downloaded.
+
 
