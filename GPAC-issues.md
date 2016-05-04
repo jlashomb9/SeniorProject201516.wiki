@@ -1,11 +1,4 @@
-cd MpegDashServerFramework
-
-cd target
-
-java ­cp mpeg­dash­server­framework­1.0.0­shaded.jar 
-
-edu.rosehulman.mpegdash.framework.CommandLineInterface
-
+Media Not Supported error in Chrome.
 https://github.com/gpac/gpac/issues/221
 
 http://stackoverflow.com/questions/22292224/which­web­browsers­support­the­mpeg­dash-
